@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rumbo Perú: feria de emprendimientos de paquetes de viaje en Lima.">
+  <title>Rumbo Perú 2027 | Feria de viajes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <script src="js/menu.js" defer></script>
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a class="logo" href="index.html">Rumbo<span>Perú</span></a>
+      <button class="hamburguesa" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" class="menu" aria-label="Principal">
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="programa.html">Programa e inscripción</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="portada">
+      <div class="contenedor portada__fila">
+        <div class="portada__texto">
+          <p class="etiqueta">Feria de emprendimientos de viajes</p>
+          <h1>Rumbo Perú 2027</h1>
+          <ul class="datos">
+            <li><strong>Fecha:</strong> <time datetime="2027-01-23">sábado 23 de enero de 2027</time></li>
+            <li><strong>Lugar:</strong> Centro Cultural Las Palmeras, Lima</li>
+          </ul>
+          <p>Reunimos a emprendimientos peruanos que arman paquetes de viaje para que compares rutas, conozcas a quienes te guían y apoyes el turismo local.</p>
+          <a class="boton" href="programa.html">Ver programa e inscribirme</a>
+        </div>
+        <figure class="portada__imagen">
+          <img src="img/portada.jpg" alt="Viajeros planificando una ruta sobre un mapa" width="800" height="900">
+        </figure>
+      </div>
+    </section>
+
+    <section class="seccion contenedor" aria-labelledby="titulo-galeria">
+      <h2 id="titulo-galeria">Emprendimientos participantes</h2>
+      <div class="galeria">
+        <article class="tarjeta">
+          <img src="img/andes.jpg" alt="Ruinas de Machu Picchu entre nubes" width="800" height="600">
+          <div class="tarjeta__cuerpo">
+            <h3>Andes Aventura</h3>
+            <p>Paquetes a Cusco de 4 días con caminatas, Valle Sagrado y Machu Picchu.</p>
+          </div>
+        </article>
+        <article class="tarjeta">
+          <img src="img/selva.jpg" alt="Bote en un río de la Amazonía peruana al atardecer" width="800" height="600">
+          <div class="tarjeta__cuerpo">
+            <h3>Selva Viva</h3>
+            <p>Escapadas a la Amazonía con paseos en bote y observación de fauna junto a guías locales.</p>
+          </div>
+        </article>
+        <article class="tarjeta">
+          <img src="img/costa.jpg" alt="Dunas del desierto de Huacachina" width="800" height="600">
+          <div class="tarjeta__cuerpo">
+            <h3>Costa y Dunas</h3>
+            <p>Full days a Paracas y Huacachina: islas, paseo en tubulares y sandboard.</p>
+          </div>
+        </article>
+      </div>
+      <p class="centrado"><a class="boton" href="programa.html">Ver programa e inscribirme</a></p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p><strong>Rumbo Perú 2027</strong>: Feria de emprendimientos de viajes</p>
+      <p>Centro Cultural Las Palmeras, Lima. Sábado 23 de enero de 2027.</p>
+      <p>Evento ficticio creado con fines académicos.</p>
+    </div>
+  </footer>
+</body>
+</html>

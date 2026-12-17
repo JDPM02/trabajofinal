@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rumbo Perú: feria de emprendimientos de paquetes de viaje en Lima.">
+  <title>Programa e inscripción | Rumbo Perú 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/menu.js" defer></script>
+  <script src="js/formulario.js" defer></script>
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a class="logo" href="index.html">Rumbo<span>Perú</span></a>
+      <button class="hamburguesa" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" class="menu" aria-label="Principal">
+        <a href="index.html">Inicio</a>
+        <a href="programa.html" aria-current="page">Programa e inscripción</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="banda">
+      <div class="contenedor">
+        <h1>Programa e inscripción</h1>
+        <p>Sábado 23 de enero de 2027. Elige una actividad y reserva tu lugar.</p>
+      </div>
+    </section>
+
+    <section class="seccion contenedor" aria-labelledby="titulo-programa">
+      <h2 id="titulo-programa">Actividades del día</h2>
+      <div class="marco">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Actividad</th>
+              <th scope="col">Hora</th>
+              <th scope="col">Responsable</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Charla: Cusco sin contratiempos</td>
+              <td><time>10:00</time></td>
+              <td>Andes Aventura</td>
+            </tr>
+            <tr>
+              <td>Taller: Mochila para la selva</td>
+              <td><time>12:00</time></td>
+              <td>Selva Viva</td>
+            </tr>
+            <tr>
+              <td>Demostración: Sandboard seguro</td>
+              <td><time>15:00</time></td>
+              <td>Costa y Dunas</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="seccion contenedor" aria-labelledby="titulo-inscripcion">
+      <h2 id="titulo-inscripcion">Inscríbete</h2>
+      <form id="formulario" class="formulario">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" autocomplete="name" pattern=".*\S.*" title="Escribe tu nombre" required>
+
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" autocomplete="email" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" title="Ejemplo: nombre@correo.com" required>
+
+        <label for="actividad">Actividad</label>
+        <select id="actividad" name="actividad" required>
+          <option value="">Seleccione una actividad</option>
+          <option value="Charla: Cusco sin contratiempos">Charla: Cusco sin contratiempos</option>
+          <option value="Taller: Mochila para la selva">Taller: Mochila para la selva</option>
+          <option value="Demostración: Sandboard seguro">Demostración: Sandboard seguro</option>
+        </select>
+
+        <button type="submit" class="boton">Inscribirme</button>
+        <p id="confirmacion" class="confirmacion" role="status" hidden></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p><strong>Rumbo Perú 2027</strong>: Feria de emprendimientos de viajes</p>
+      <p>Centro Cultural Las Palmeras, Lima. Sábado 23 de enero de 2027.</p>
+      <p>Evento ficticio creado con fines académicos.</p>
+    </div>
+  </footer>
+</body>
+</html>
